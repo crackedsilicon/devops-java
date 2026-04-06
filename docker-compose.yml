@@ -43,8 +43,6 @@ services:
       JAVA_OPTS: "-Djenkins.install.runSetupWizard=false"
       SONAR_HOST_URL: ${SONAR_HOST_URL:-http://sonarqube:9000}
       SONAR_TOKEN: ${SONAR_TOKEN:-}
-      SONAR_LOGIN: ${SONAR_LOGIN:-admin}
-      SONAR_PASSWORD: ${SONAR_PASSWORD:-admin}
     volumes:
       - jenkins_home:/var/jenkins_home
       - /var/run/docker.sock:/var/run/docker.sock
