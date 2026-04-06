@@ -1,0 +1,8 @@
+workflow-aggregator
+blueocean
+git
+github
+pipeline-stage-view
+docker-workflow
+junit
+jacoco
