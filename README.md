@@ -69,6 +69,13 @@ Default SonarQube credentials:
 - username: `admin`
 - password: `admin`
 
+Recommended Sonar auth for Jenkins:
+
+1. SonarQube -> My Account -> Security -> Generate Token
+2. Put token in `.env` as `SONAR_TOKEN=<your_token>`
+3. Recreate Jenkins container:
+   - `docker compose up -d --force-recreate jenkins`
+
 ## Configure Jenkins Job
 
 1. Open Jenkins (`http://localhost:8080`).
@@ -77,6 +84,8 @@ Default SonarQube credentials:
 4. Set SCM to **Git**, provide your GitHub repository URL.
 5. Script path: `Jenkinsfile`.
 6. Save and run **Build Now**.
+
+If checkout fails with `couldn't find remote ref refs/heads/main`, set the Jenkins branch specifier to your actual branch (for example `*/master`).
 
 ## GitHub Webhook Trigger (for live demo)
 
